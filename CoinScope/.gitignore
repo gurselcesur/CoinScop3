@@ -1,0 +1,100 @@
+# ===========================
+# Swift / Xcode .gitignore
+# ===========================
+
+# Build artifacts
+build/
+DerivedData/
+
+# Xcode user data
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xcuserstate
+
+# Xcode project workspace
+project.xcworkspace/
+xcshareddata/
+xcuserdata/
+*.xccheckout
+
+# Swift Package Manager
+/.build/
+Packages/
+Package.pins
+Package.resolved
+.swiftpm/xcode/package.xcworkspace/
+.swiftpm/
+
+# CocoaPods
+Pods/
+Podfile.lock
+# (If you want reproducible builds, you can keep Podfile.lock)
+
+# Carthage
+Carthage/Build/
+
+# Accio dependency management
+Dependencies/
+.accio/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Code coverage
+*.xccovreport
+*.xccovarchive
+
+# Temporary / logs
+*.log
+*.swp
+*.swo
+.DS_Store
+*.moved-aside
+*.xcuserstate
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Simulator / device data
+*.dSYM
+*.ipa
+*.app
+*.app.dSYM.zip
+
+# Firebase / Secrets / Config files
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+Secrets.plist
+**/Secrets.plist
+Configs/*.xcconfig
+**/*.xcconfig
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.*
+
+# Output / export
+ExportOptions.plist
+*.xcarchive
+*.crash
+*.plist.tmp
+
+# Swift Package cache
+.swiftpm/
+
+# macOS junk
+*.DS_Store
